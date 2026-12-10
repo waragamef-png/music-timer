@@ -1,5 +1,7 @@
-const CACHE = "music-timer-v1";
-const ASSETS = ["./", "./index.html", "./manifest.json"];
+const CACHE = "music-timer-v2";
+const ASSETS = ["./", "./index.html", "./manifest.json",
+  "./audio/cancan.txt", "./audio/csikos.txt", "./audio/william.txt",
+  "./audio/nutcracker.txt", "./audio/weasel.txt", "./audio/sneaky.txt", "./audio/fluffing.txt"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
